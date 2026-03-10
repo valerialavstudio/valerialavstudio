@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Valeria 👋
 
-<!--
-**valerialavstudio/valerialavstudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Strategist & UX Designer focused on complex digital systems.
 
-Here are some ideas to get you started:
+I work at the intersection of **design, research and technology**, building digital products that align business strategy with real user needs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Areas of work
+
+• UX / Product Design  
+• UX Research & Product Discovery  
+• Complex Digital Systems  
+• Data-driven Product Strategy  
+• UX Systems & Design Thinking  
+
+---
+
+## Current interests
+
+I’m currently exploring the intersection between **UX, product architecture and software development**, including:
+
+• Frontend development  
+• Product analytics  
+• System thinking in digital products  
+• Multi-agent architectures  
+
+---
+
+## Background
+
+Graphic Designer (UNNE)  
+Researcher in social sciences  
+Educator in digital design and technology  
+
+With more than a decade of experience creating **learning experiences, digital content and user-centered products**.
+
+---
+
+## Currently building
+
+Exploring new ways to design **meaningful, scalable digital products** through UX research, product strategy and software collaboration.
+
+---
+
+## Connect
+
+LinkedIn  
+Portfolio (coming soon)
