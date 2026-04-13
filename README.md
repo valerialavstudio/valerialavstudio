@@ -46,4 +46,4 @@ Exploring new ways to design **meaningful, scalable digital products** through U
 ## Connect
 
 LinkedIn  
-Portfolio (coming soon)
+https://www.linkedin.com/in/valeria-lav/
